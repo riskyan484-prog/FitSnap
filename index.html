@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UKK_Risky_Andrean</title>
+    <!-- CSS Bootstrap bawaan proyekmu -->
+    <link class="responsive-img" rel="stylesheet" href="css/bootstrap.min.css">
+    <link class="responsive-img" rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+    <!-- Navbar dengan Tombol Hamburger -->
+    <nav class="navbar navbar-expand-lg sticky-top navbar-dark bg-success px-4">
+        <div class="container-fluid">
+            <!-- Logo dan Nama Aplikasi -->
+            <a class="navbar-brand d-flex align-items-center" href="#">
+                <img class="rounded-circle me-3" src="assets/logo.png" alt="Logo" style="width: 40px; height: 40px;">
+                <h2 class="text-white mb-0 fs-3">FitSnap</h2>
+            </a>
+            
+            <!-- Tombol Hamburger (Muncul otomatis di HP) -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+                
+            <!-- Menu Navigasi -->
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <div class="navbar-nav ms-auto text-end pt-3 pt-lg-0">
+                    <a class="nav-link text-white" href="#beranda">Beranda</a>
+                    <a class="nav-link text-white" href="#tentangkami">Tentang Kami</a>
+                    <a class="nav-link text-white" href="#kategori">Kategori</a>
+                    <a class="nav-link text-white" href="login.html">Login</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header (w-100 agar lebar gambar penuh di HP, img-fluid agar proporsional) -->
+    <section>
+        <img class="img-fluid w-100" src="assets/header.png" alt="Header">
+    </section>
+
+    <!-- Tentang Kami (Responsif: Tumpuk di HP, Berjejer di Laptop) -->
+    <section style="background-color: rgb(217, 229, 243);" id="tentangkami" class="py-5">
+        <div class="container">
+            <div class="row align-items-center flex-column-reverse flex-md-row">
+                <!-- col-md-9 artinya 9 kolom di laptop, tapi otomatis 12 kolom (penuh) di HP -->
+                <div class="col-md-9 text-center text-md-start">
+                    <h2>Tentang Kami</h2>
+                    <p class="pt-3">
+                        Selamat datang di FitSnap, platform kesehatan digital yang membantu Anda memantau kondisi tubuh dengan mudah, cepat, dan akurat melalui perhitungan BMI (Body Mass Index).
+                        Kami percaya bahwa hidup sehat dimulai dari langkah kecil. Dengan FitSnap, Anda dapat mengetahui apakah berat badan Anda sudah ideal berdasarkan tinggi badan, sekaligus mendapatkan wawasan kesehatan yang lebih baik untuk mendukung gaya hidup sehat setiap hari.
+                        FitSnap dirancang dengan tampilan yang sederhana, modern, dan mudah digunakan sehingga siapa pun dapat melakukan pengecekan BMI kapan saja dan di mana saja. Kami hadir untuk membantu Anda lebih peduli terhadap kesehatan tubuh, meningkatkan kebiasaan hidup sehat, dan membangun masa depan yang lebih baik.
+                    </p>
+                </div>
+                <div class="col-md-3 text-center mb-4 mb-md-0">
+                    <img class="img-fluid" src="assets/logo.png" alt="Logo" style="max-width: 150px;">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Layanan (Grid Responsif) -->
+    <section style="background-color: forestgreen;" class="py-5">
+        <div class="container">
+            <h2 class="text-center text-white mb-4">Layanan</h2>
+            <div class="row text-white text-center g-3">
+                <!-- Berjejer 3 kolom di laptop, otomatis menumpuk di HP -->
+                <div class="col-md-4">
+                    <div class="p-3 border border-white rounded">
+                        <p class="mb-0">Menghitung BMI</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="p-3 border border-white rounded">
+                        <p class="mb-0">Menentukan kategori pengguna berdasarkan hasil BMI</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="p-3 border border-white rounded">
+                        <p class="mb-0">Memberikan saran berdasarkan hasil BMI pengguna</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Kategori (Gambar otomatis mengecil di HP) -->
+    <section style="background-color: rgb(46, 140, 218);" id="kategori" class="py-5">
+        <div class="container text-center">
+            <h2 class="text-white mb-4">Kategori</h2>
+            <div class="row justify-content-center g-3">
+                <!-- col-6 artinya di HP tampil berjejer 2 gambar per baris, col-md-3 artinya di laptop tampil 4 gambar per baris -->
+                <div class="col-6 col-md-3"><img class="img-fluid" src="assets/kurus.png" alt="Kurus"></div>
+                <div class="col-6 col-md-3"><img class="img-fluid" src="assets/normal.png" alt="Normal"></div>
+                <div class="col-6 col-md-3"><img class="img-fluid" src="assets/overweight.png" alt="Overweight"></div>
+                <div class="col-6 col-md-3"><img class="img-fluid" src="assets/obesitas.png" alt="Obesitas"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Alamat (Tumpuk vertikal di HP) -->
+    <section style="background-color: rgb(117, 195, 209);" class="py-5">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-md-4 text-center text-md-start">
+                    <h2>Alamat Office FitSnap</h2>
+                    <p class="mb-0">
+                        Jl. Sehat Bersama No. 25<br>
+                        Kecamatan Harmoni, Kota Jakarta Selatan<br>
+                        DKI Jakarta 12560<br>
+                        Indonesia<br>
+                        📞 (021) 555-8899
+                    </p>
+                </div>
+                <div class="col-md-8">
+                    <!-- w-100 membuat Google Map otomatis selebar layar HP -->
+                    <iframe class="w-100" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3966.407325753674!2d106.81711527586802!3d-6.209885460829435!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e69f40258cd7d25%3A0x685ae43a68f66fd5!2sSNAP%20Fitness%20Indonesia%20(Head%20Office)!5e0!3m2!1sen!2sid!4v1778484979641!5m2!1sen!2sid" height="300" style="border:0;" loading="lazy"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-success text-white py-4">
+        <div class="container text-center">
+            <p class="mb-1">&copy; UKK Risky Andrean</p>
+            <p class="mb-0">SMK Dinamika Pembangunan 2 Jakarta</p>
+        </div>
+    </footer>
+
+    <!-- WAJIB: Script Bootstrap agar tombol hamburger bisa diklik saat di HP -->
+    <script src="js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

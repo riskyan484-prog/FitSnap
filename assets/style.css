@@ -1,0 +1,32 @@
+.header{
+    width: 1897px;
+}
+
+.logo{
+    width: 350px;
+}
+
+.kurus{
+    width: 300px;
+}
+
+.normal{
+    width: 300px;
+}
+
+.overweight{
+    width: 300px;
+}
+
+.obesitas{
+    width: 300px;
+}
+
+.background-colour{
+    background-color: cyan;
+    background-size: cover;
+}
+
+.log{
+    width: 50px;
+}
